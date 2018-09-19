@@ -4,16 +4,19 @@ These applications (as do most free windows tools) can be installed using [Choco
 * [Git](https://git-scm.com/download/win).  
 [This](https://tutesfornewdevelopers.wordpress.com/2017/08/27/git-windows/) tutorial seems reasonable, except that I chose `openSSL` instead of `Windows Secure Channel`, assuming openSSL will be better documented and addressed in mainstream git-related tutorials.  
 Speaking of, you should also [create an SSH key and connect it to your github account](https://help.github.com/articles/connecting-to-github-with-ssh/).    
+Also, [configure your git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)  
 Verify installation of git by using it in a new command prompt: `git --version` should print something like `git version {...}`  
 Also, [verify ssh connection to github](https://help.github.com/articles/testing-your-ssh-connection/)
 
 * [CMake](https://cmake.org/download/) version 3.12.2 at least.  
 Verify installation of cmake by using it in a new command prompt: `cmake --version` should print something like `cmake version 3.12.2`  
+Cmake is basically 'yo-dog I hear you like build configurations so here's a build configuration system to configure your build configuration system'. It compiles  3rd party build configurations from its own build configurations.
 * [ninja](https://ninja-build.org/).  
 Verify installation of ninja by using it in a new command prompt: `ninja --version` should print something like `1.7.2`  
+Ninja is a build tool. If you want to use more standard build tools, you can choose to use visual studio (not vscode) build tool, or makefiles. Just download, install and [configure](https://vector-of-bool.github.io/docs/vscode-cmake-tools/configuring.html?highlight=ninja#a-crash-course-on-cmake-s-configuration-process) accordingly.
 * [vscode](https://code.visualstudio.com/) with these [extensions](https://code.visualstudio.com/docs/editor/extension-gallery): 
   * [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
-  * [CMake Tools](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.cmake-tools)
+  * [CMake Tools](https://marketplace.visualstudio.com/items?itemName=vector-of-bool.cmake-tools) 
   * [CMake Tools Helper](https://marketplace.visualstudio.com/items?itemName=maddouri.cmake-tools-helper)
   * [vscode-lua](https://marketplace.visualstudio.com/items?itemName=trixnz.vscode-lua)
 
